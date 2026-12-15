@@ -1,4 +1,4 @@
-# Hey, welcome to my GitHub! 👋
+# Hey, welcome! 👋
 
 I'm Fernando, a Data & Product professional based in Brazil.
 
